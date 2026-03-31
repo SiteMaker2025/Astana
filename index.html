@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Астана — Город Будущего</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="page-overlay" id="pageOverlay"></div>
+
+<header id="header">
+  <div class="header-inner">
+    <a href="#home" class="logo" data-scroll>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Emblem_of_Astana.svg/60px-Emblem_of_Astana.svg.png" alt="Astana" class="logo-emblem" onerror="this.style.display='none'"/>
+      <span class="logo-text" data-i18n="logo">АСТАНА</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home"    class="nav-link" data-i18n="nav_home"    data-scroll>Главная</a>
+      <a href="#about"   class="nav-link" data-i18n="nav_about"   data-scroll>О городе</a>
+      <a href="#places"  class="nav-link" data-i18n="nav_places"  data-scroll>Места</a>
+      <a href="#routes"  class="nav-link" data-i18n="nav_routes"  data-scroll>Маршруты</a>
+      <a href="#food"    class="nav-link" data-i18n="nav_food"    data-scroll>Еда</a>
+      <a href="#gallery" class="nav-link" data-i18n="nav_gallery" data-scroll>Галерея</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="ru">RU</button>
+        <span class="lang-sep">|</span>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <img id="heroImg" src="Astanaskylines.jpg" alt="Astana skyline" class="hero-photo"/>
+    <div class="hero-overlay"></div>
+    <div class="hero-vignette"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge reveal-up" data-delay="0">
+      <span class="badge-pulse"></span>
+      <span data-i18n="hero_badge">Казахстан · Столица</span>
+    </div>
+    <h1 class="hero-title reveal-up" data-delay="1">
+      <span class="line1" data-i18n="hero_title_1">Открой для себя</span>
+      <em class="line2 gold-italic" data-i18n="hero_title_2">Астану</em>
+    </h1>
+    <p class="hero-sub reveal-up" data-delay="2" data-i18n="hero_sub">Город, где архитектура будущего встречает культуру Великой Степи</p>
+    <div class="hero-btns reveal-up" data-delay="3">
+      <a href="#places" class="btn btn-primary" data-scroll data-i18n="hero_btn1">Исследовать</a>
+      <a href="#routes" class="btn btn-outline" data-scroll data-i18n="hero_btn2">Маршруты</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span data-i18n="scroll_hint">Прокрутите</span>
+    <div class="scroll-bar"><div class="scroll-bar-inner"></div></div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat reveal-up" data-delay="4"><span class="stat-num">2M+</span><span class="stat-label" data-i18n="stat1">Жителей</span></div>
+    <div class="stat reveal-up" data-delay="5"><span class="stat-num">97м</span><span class="stat-label" data-i18n="stat2">Байтерек</span></div>
+    <div class="stat reveal-up" data-delay="6"><span class="stat-num">1997</span><span class="stat-label" data-i18n="stat3">Столица с</span></div>
+  </div>
+</section>
+
+<section id="about" class="about section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="about_tag">О городе</span>
+      <h2 class="section-title" data-i18n="about_title">Город настоящего<br>и будущего</h2>
+      <p class="section-sub" data-i18n="about_sub">Молодая столица с древними корнями, символ современного Казахстана</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-left reveal-left">
+        <div class="about-img-block">
+          <img src="Akorda.jpg" alt="Акорда" class="about-img-main"/>
+          <img src="Bayterek.jpg" alt="Байтерек" class="about-img-float"/>
+        </div>
+      </div>
+      <div class="about-right reveal-right">
+        <p class="about-lead" data-i18n="about_p1">Астана — столица Казахстана, расположенная в сердце Евразийской степи. Основанная как новая столица в 1997 году, она превратилась в один из самых впечатляющих городов мира.</p>
+        <p data-i18n="about_p2">Небоскрёбы и купола, созданные Норманом Фостером и Кисё Курокавой, соседствуют с традиционными казахскими мотивами. Это место, где история и ультрасовременность рассказывают одну общую историю.</p>
+        <div class="facts-grid">
+          <div class="fact-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3082/3082383.png" alt="capital" class="fact-icon"/>
+            <div>
+              <div class="fact-label" data-i18n="fact1_label">Статус</div>
+              <div class="fact-val" data-i18n="fact1_val">Столица Казахстана</div>
+            </div>
+          </div>
+          <div class="fact-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1146/1146869.png" alt="climate" class="fact-icon"/>
+            <div>
+              <div class="fact-label" data-i18n="fact2_label">Климат</div>
+              <div class="fact-val" data-i18n="fact2_val">Резко-континентальный</div>
+            </div>
+          </div>
+          <div class="fact-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/681/681443.png" alt="population" class="fact-icon"/>
+            <div>
+              <div class="fact-label" data-i18n="fact3_label">Население</div>
+              <div class="fact-val" data-i18n="fact3_val">Более 2 млн чел.</div>
+            </div>
+          </div>
+          <div class="fact-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2489/2489756.png" alt="currency" class="fact-icon"/>
+            <div>
+              <div class="fact-label" data-i18n="fact4_label">Валюта</div>
+              <div class="fact-val" data-i18n="fact4_val">Тенге (KZT)</div>
+            </div>
+          </div>
+          <div class="fact-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3125/3125713.png" alt="airport" class="fact-icon"/>
+            <div>
+              <div class="fact-label" data-i18n="fact5_label">Аэропорт</div>
+              <div class="fact-val" data-i18n="fact5_val">Международный</div>
+            </div>
+          </div>
+          <div class="fact-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/854/854878.png" alt="location" class="fact-icon"/>
+            <div>
+              <div class="fact-label" data-i18n="fact6_label">Координаты</div>
+              <div class="fact-val">51°10′N 71°26′E</div>
+            </div>
+          </div>
+        </div>
+        <a href="#places" class="btn btn-ghost" data-scroll data-i18n="about_btn">Смотреть достопримечательности →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="places" class="places section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="places_tag">Достопримечательности</span>
+      <h2 class="section-title" data-i18n="places_title">Знаковые места Астаны</h2>
+      <p class="section-sub" data-i18n="places_sub">Архитектурные шедевры и культурные символы столицы</p>
+    </div>
+    <div class="places-grid">
+      <div class="place-card reveal-up" data-delay="0">
+        <div class="place-img-wrap">
+          <img src="Bayterek.jpg" alt="Байтерек" class="place-img"/>
+          <div class="place-overlay"></div>
+          <span class="place-badge" data-i18n="place_tag_arch">Архитектура</span>
+        </div>
+        <div class="place-body">
+          <h3 data-i18n="place1_name">Байтерек</h3>
+          <p data-i18n="place1_desc">Символ Астаны — монумент «Мировое дерево» высотой 97 метров со смотровой площадкой и золотым шаром на вершине.</p>
+          <button class="btn btn-small btn-neon" data-modal="bayterek" data-i18n="more_btn">Подробнее</button>
+        </div>
+      </div>
+      <div class="place-card reveal-up" data-delay="1">
+        <div class="place-img-wrap">
+          <img src="khanshatir.jpg" alt="Хан Шатыр" class="place-img"/>
+          <div class="place-overlay"></div>
+          <span class="place-badge" data-i18n="place_tag_shop">Торговля</span>
+        </div>
+        <div class="place-body">
+          <h3 data-i18n="place2_name">Хан Шатыр</h3>
+          <p data-i18n="place2_desc">Гигантский шатёр высотой 150 м по проекту Нормана Фостера. Внутри — торговый центр с тропическим пляжем.</p>
+          <button class="btn btn-small btn-neon" data-modal="khanshatyr" data-i18n="more_btn">Подробнее</button>
+        </div>
+      </div>
+      <div class="place-card reveal-up" data-delay="2">
+        <div class="place-img-wrap">
+          <img src="Akorda.jpg" alt="Акорда" class="place-img"/>
+          <div class="place-overlay"></div>
+          <span class="place-badge" data-i18n="place_tag_gov">Государство</span>
+        </div>
+        <div class="place-body">
+          <h3 data-i18n="place3_name">Акорда</h3>
+          <p data-i18n="place3_desc">Официальная резиденция Президента Казахстана. Величественный белый дворец с золотым куполом на берегу реки Есиль.</p>
+          <button class="btn btn-small btn-neon" data-modal="akorda" data-i18n="more_btn">Подробнее</button>
+        </div>
+      </div>
+      <div class="place-card reveal-up" data-delay="3">
+        <div class="place-img-wrap">
+          <img src="hazretsultan.jpg" alt="Хазрет Султан" class="place-img"/>
+          <div class="place-overlay"></div>
+          <span class="place-badge" data-i18n="place_tag_relig">Религия</span>
+        </div>
+        <div class="place-body">
+          <h3 data-i18n="place4_name">Хазрет Султан</h3>
+          <p data-i18n="place4_desc">Крупнейшая мечеть Центральной Азии. Вмещает 10 000 верующих, украшена традиционными казахскими орнаментами.</p>
+          <button class="btn btn-small btn-neon" data-modal="hazrat" data-i18n="more_btn">Подробнее</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-inner" id="modalContent"></div>
+  </div>
+</div>
+
+<section id="routes" class="routes section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="routes_tag">Маршруты</span>
+      <h2 class="section-title" data-i18n="routes_title">Планируй путешествие</h2>
+      <p class="section-sub" data-i18n="routes_sub">Готовые маршруты для любого формата поездки</p>
+    </div>
+    <div class="routes-tabs">
+      <button class="route-tab active" data-route="day1" data-i18n="route_tab1">1 день</button>
+      <button class="route-tab" data-route="day3" data-i18n="route_tab2">3 дня</button>
+      <button class="route-tab" data-route="weekend" data-i18n="route_tab3">Выходные</button>
+    </div>
+
+    <div class="route-panel active" id="route-day1">
+      <div class="timeline">
+        <div class="tl-item reveal-left" data-delay="0">
+          <div class="tl-left"><div class="tl-time">09:00</div><div class="tl-line"></div></div>
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <img src="Bayterek.jpg" alt="Байтерек" class="tl-img"/>
+            <div class="tl-text"><h4 data-i18n="d1_t1_title">Байтерек</h4><p data-i18n="d1_t1_desc">Начните день со смотровой площадки. Панорама города утром — незабываемое зрелище.</p><span class="tl-duration">~2 ч</span></div>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="1">
+          <div class="tl-left"><div class="tl-time">11:30</div><div class="tl-line"></div></div>
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <img src="khanshatir.jpg" alt="Хан Шатыр" class="tl-img"/>
+            <div class="tl-text"><h4 data-i18n="d1_t2_title">Хан Шатыр</h4><p data-i18n="d1_t2_desc">Прогулка по уникальному торговому центру-шатру. Обед в одном из ресторанов внутри.</p><span class="tl-duration">~2 ч</span></div>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="2">
+          <div class="tl-left"><div class="tl-time">14:00</div><div class="tl-line"></div></div>
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <img src="naberezhnaya.jpg" alt="Набережная" class="tl-img"/>
+            <div class="tl-text"><h4 data-i18n="d1_t3_title">Набережная Есиля</h4><p data-i18n="d1_t3_desc">Прогулка по обновлённой набережной, вид на Акорду и Дворец мира.</p><span class="tl-duration">~1.5 ч</span></div>
+          </div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="3">
+          <div class="tl-left"><div class="tl-time">16:00</div></div>
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <img src="hazretsultan.jpg" alt="Хазрет Султан" class="tl-img"/>
+            <div class="tl-text"><h4 data-i18n="d1_t4_title">Хазрет Султан</h4><p data-i18n="d1_t4_desc">Величественная мечеть. Вечернее освещение особенно красиво.</p><span class="tl-duration">~1 ч</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="route-panel" id="route-day3">
+      <div class="timeline">
+        <div class="tl-item reveal-left" data-delay="0">
+          <div class="tl-left"><div class="tl-time" data-i18n="day1_label">День 1</div><div class="tl-line"></div></div>
+          <div class="tl-dot tl-dot-gold"></div>
+          <div class="tl-card"><img src="arkhitektura.jpg" alt="Архитектура" class="tl-img"/><div class="tl-text"><h4 data-i18n="d3_t1_title">Архитектурные иконы</h4><p data-i18n="d3_t1_desc">Байтерек, Акорда, набережная Есиля, площадь Независимости.</p><span class="tl-duration" data-i18n="full_day">Полный день</span></div></div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="1">
+          <div class="tl-left"><div class="tl-time" data-i18n="day2_label">День 2</div><div class="tl-line"></div></div>
+          <div class="tl-dot tl-dot-gold"></div>
+          <div class="tl-card"><img src="hazretsultan.jpg" alt="Культура" class="tl-img"/><div class="tl-text"><h4 data-i18n="d3_t2_title">Культура и религия</h4><p data-i18n="d3_t2_desc">Хазрет Султан, Национальный музей, Дворец мира и согласия.</p><span class="tl-duration" data-i18n="full_day">Полный день</span></div></div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="2">
+          <div class="tl-left"><div class="tl-time" data-i18n="day3_label">День 3</div></div>
+          <div class="tl-dot tl-dot-gold"></div>
+          <div class="tl-card"><img src="park.jpg" alt="Парки" class="tl-img"/><div class="tl-text"><h4 data-i18n="d3_t3_title">Парки и гастрономия</h4><p data-i18n="d3_t3_desc">Центральный парк, Хан Шатыр, рестораны на левом берегу.</p><span class="tl-duration" data-i18n="full_day">Полный день</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="route-panel" id="route-weekend">
+      <div class="timeline">
+        <div class="tl-item reveal-left" data-delay="0">
+          <div class="tl-left"><div class="tl-time" data-i18n="sat_label">Сб утро</div><div class="tl-line"></div></div>
+          <div class="tl-dot tl-dot-neon"></div>
+          <div class="tl-card"><img src="Bayterek.jpg" alt="Байтерек" class="tl-img"/><div class="tl-text"><h4 data-i18n="we_t1_title">Есиль + Байтерек</h4><p data-i18n="we_t1_desc">Утренняя прогулка, завтрак у реки, подъём на Байтерек.</p><span class="tl-duration">09:00–13:00</span></div></div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="1">
+          <div class="tl-left"><div class="tl-time" data-i18n="sat_pm_label">Сб вечер</div><div class="tl-line"></div></div>
+          <div class="tl-dot tl-dot-neon"></div>
+          <div class="tl-card"><img src="nightastana.jpg" alt="Ночная Астана" class="tl-img"/><div class="tl-text"><h4 data-i18n="we_t2_title">Гастро-вечер</h4><p data-i18n="we_t2_desc">Ресторанный квартал, казахская кухня, вечерние огни города.</p><span class="tl-duration">18:00–22:00</span></div></div>
+        </div>
+        <div class="tl-item reveal-left" data-delay="2">
+          <div class="tl-left"><div class="tl-time" data-i18n="sun_label">Вс</div></div>
+          <div class="tl-dot tl-dot-neon"></div>
+          <div class="tl-card"><img src="hanshatir.jpg" alt="Хан Шатыр" class="tl-img"/><div class="tl-text"><h4 data-i18n="we_t3_title">Хан Шатыр + Музей</h4><p data-i18n="we_t3_desc">Шопинг в Хан Шатыре, Национальный музей, отъезд.</p><span class="tl-duration">10:00–16:00</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="food" class="food section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="food_tag">Гастрономия</span>
+      <h2 class="section-title" data-i18n="food_title">Где поесть в Астане</h2>
+      <p class="section-sub" data-i18n="food_sub">От традиционной казахской кухни до мировых гастрономических трендов</p>
+    </div>
+    <div class="food-filters">
+      <button class="filter-btn active" data-filter="all"      data-i18n="filter_all">Все</button>
+      <button class="filter-btn"        data-filter="kazakh"   data-i18n="filter_kazakh">Казахская</button>
+      <button class="filter-btn"        data-filter="asian"    data-i18n="filter_asian">Азиатская</button>
+      <button class="filter-btn"        data-filter="european" data-i18n="filter_european">Европейская</button>
+    </div>
+    <div class="food-grid" id="foodGrid">
+      <div class="food-card reveal-up" data-delay="0" data-cuisine="kazakh">
+        <div class="food-img-wrap">
+          <img src="beshbarmak.jpg" alt="Бешбармак" class="food-img"/>
+          <div class="food-rating"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="★" class="star-ico"/> 4.8</div>
+        </div>
+        <div class="food-body">
+          <div class="food-tag" data-i18n="cuisine_kazakh">Казахская кухня</div>
+          <h3 data-i18n="rest1_name">Дастархан</h3>
+          <p data-i18n="rest1_desc">Лучший бешбармак города. Традиционная обстановка, живая музыка вечером.</p>
+          <div class="food-meta"><span data-i18n="sredne_addr">Средне</span><span data-i18n="rest1_area">Левый берег</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal-up" data-delay="1" data-cuisine="european">
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Sky Kitchen" class="food-img"/>
+          <div class="food-rating"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="★" class="star-ico"/> 4.7</div>
+        </div>
+        <div class="food-body">
+          <div class="food-tag" data-i18n="cuisine_european">Европейская кухня</div>
+          <h3 data-i18n="rest2_name">Sky Kitchen</h3>
+          <p data-i18n="rest2_desc">Панорамный ресторан с видом на ночную Астану. Авторская кухня шеф-повара.</p>
+          <div class="food-meta"><span data-i18n="dorogo_addr">Дорого</span><span data-i18n="rest2_area">Центр</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal-up" data-delay="2" data-cuisine="asian">
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=80" alt="Silk Road" class="food-img"/>
+          <div class="food-rating"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="★" class="star-ico"/> 4.6</div>
+        </div>
+        <div class="food-body">
+          <div class="food-tag" data-i18n="cuisine_asian">Азиатская кухня</div>
+          <h3 data-i18n="rest3_name">Silk Road</h3>
+          <p data-i18n="rest3_desc">Путешествие по вкусам Великого шёлкового пути. Лагман, манты, плов.</p>
+          <div class="food-meta"><span data-i18n="sredne_addr">Средне</span><span data-i18n="rest3_area">Старый город</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal-up" data-delay="3" data-cuisine="kazakh">
+        <div class="food-img-wrap">
+          <img src="urta.jpg" alt="Юрта" class="food-img"/>
+          <div class="food-rating"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="★" class="star-ico"/> 4.9</div>
+        </div>
+        <div class="food-body">
+          <div class="food-tag" data-i18n="cuisine_kazakh">Казахская кухня</div>
+          <h3 data-i18n="rest4_name">Юрта</h3>
+          <p data-i18n="rest4_desc">Аутентичный ресторан в стиле кочевников. Кымыз, баурсаки, чай.</p>
+          <div class="food-meta"><span data-i18n="deshevo_addr">Дешево</span><span data-i18n="rest4_area">Пр. Туран</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal-up" data-delay="4" data-cuisine="european">
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="Nomad Brew" class="food-img"/>
+          <div class="food-rating"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="★" class="star-ico"/> 4.5</div>
+        </div>
+        <div class="food-body">
+          <div class="food-tag">Кофейня</div>
+          <h3 data-i18n="rest5_name">Nomad Brew</h3>
+          <p data-i18n="rest5_desc">Specialty-кофе и авторские десерты. Лучшее место для работы и встреч.</p>
+          <div class="food-meta"><span data-i18n="deshevo_addr">Дешево</span><span data-i18n="rest5_area">Хан Шатыр</span></div>
+        </div>
+      </div>
+      <div class="food-card reveal-up" data-delay="5" data-cuisine="asian">
+        <div class="food-img-wrap">
+          <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=600&q=80" alt="Tokyo Diner" class="food-img"/>
+          <div class="food-rating"><img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="★" class="star-ico"/> 4.7</div>
+        </div>
+        <div class="food-body">
+          <div class="food-tag" data-i18n="cuisine_asian">Азиатская кухня</div>
+          <h3 data-i18n="rest6_name">Tokyo Diner</h3>
+          <p data-i18n="rest6_desc">Японская кухня: суши, рамен, робата-гриль в сердце Казахстана.</p>
+          <div class="food-meta"><span data-i18n="dorogo_addr">Дорого</span><span data-i18n="rest6_area">Левый берег</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="gallery" class="gallery section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag" data-i18n="gallery_tag">Галерея</span>
+      <h2 class="section-title" data-i18n="gallery_title">Астана в кадре</h2>
+      <p class="section-sub" data-i18n="gallery_sub">Визуальное путешествие по столице Казахстана</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gal-item reveal-scale" data-delay="1" data-lb="1">
+        <img src="Bayterek.jpg" alt="Байтерек" loading="lazy"/>
+        <div class="gal-cap"><span data-i18n="gal2">Башня Байтерек</span></div>
+      </div>
+      <div class="gal-item reveal-scale" data-delay="2" data-lb="2">
+        <img src="hanshatir.jpg" alt="Хан Шатыр" loading="lazy"/>
+        <div class="gal-cap"><span data-i18n="gal3">Хан Шатыр</span></div>
+      </div>
+      <div class="gal-item g-tall reveal-scale" data-delay="3" data-lb="3">
+        <img src="hazretsultan.jpg" alt="Хазрет Султан" loading="lazy"/>
+        <div class="gal-cap"><span data-i18n="gal4">Мечеть Хазрет Султан</span></div>
+      </div>
+      <div class="gal-item reveal-scale" data-delay="4" data-lb="4">
+        <img src="Akorda.jpg" alt="Акорда" loading="lazy"/>
+        <div class="gal-cap"><span data-i18n="gal5">Дворец Акорда</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <div class="lb-backdrop" id="lbBackdrop"></div>
+  <button class="lb-close" id="lbClose">✕</button>
+  <button class="lb-prev" id="lbPrev">‹</button>
+  <button class="lb-next" id="lbNext">›</button>
+  <div class="lb-stage" id="lbStage"></div>
+  <div class="lb-info">
+    <div class="lb-caption" id="lbCaption"></div>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+</div>
+<footer class="footer">
+  <div class="footer-top-glow"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Emblem_of_Astana.svg/80px-Emblem_of_Astana.svg.png" alt="Astana" class="footer-emblem" onerror="this.style.display='none'"/>
+        <h3 data-i18n="footer_brand">Астана</h3>
+        <p data-i18n="footer_brand_sub">Сердце Казахстана · Город будущего</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_nav_title">Навигация</h4>
+        <a href="#home"    data-scroll data-i18n="nav_home">Главная</a>
+        <a href="#about"   data-scroll data-i18n="nav_about">О городе</a>
+        <a href="#places"  data-scroll data-i18n="nav_places">Места</a>
+        <a href="#routes"  data-scroll data-i18n="nav_routes">Маршруты</a>
+        <a href="#food"    data-scroll data-i18n="nav_food">Еда</a>
+        <a href="#gallery" data-scroll data-i18n="nav_gallery">Галерея</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_contact_title">ggg</h4>
+        <div class="contact-row">
+          <a href="https://sitemaker2025.github.io/fsociety/" target="_blank" rel="noopener noreferrer"
+          data-i18n="footer_Fsociety">Сайт Fsociety</a>
+        </div>
+        <div class="contact-row">
+          <a href="https://sitemaker2025.github.io/Schumacher/" target="_blank" rel="noopener noreferrer"
+          data-i18n="footer_Schumi">Сайт про Шумахера</a>
+        </div>
+        <div class="contact-row">
+          <a href="https://sitemaker2025.github.io/8march/" target="_blank" rel="noopener noreferrer"
+          data-i18n="footer_8march">Сайт 8 марта</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="social-row">
+          <h4 data-i18n="footer_social_title">Другие сайты</h4>
+          <div class="contact-row"></div>
+        <div class="contact-row">
+          <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="loc" class="contact-ico"/>
+          <span data-i18n="footer_addr">Астана, Казахстан</span>
+        </div>
+        <div class="contact-row">
+          <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="email" class="contact-ico"/>
+          <span>sikseven@gmail.com</span>
+        </div>
+        <div class="contact-row">
+          <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" alt="tel" class="contact-ico"/>
+          <span>+7 777 14 88</span>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copy">10 баллов за сайт</p>
+      <button class="back-top" id="backTop" aria-label="Back to top">
+        <img src="https://cdn-icons-png.flaticon.com/512/2985/2985150.png" alt="up" class="up-ico"/>
+      </button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
